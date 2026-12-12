@@ -1,0 +1,10 @@
+{
+  "name": "@monorepo/api",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.16.0",
+    "axios": "^1.22.0"
+  }
+}

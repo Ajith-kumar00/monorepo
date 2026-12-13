@@ -16,7 +16,7 @@ import type {
   MainTabParamList,
 } from './NavigationTypes';
 
-import HomeScreen from '../screens/HomeScreen';
+import HomeScreen from '../screens/HomeScreen/HomeScreen';
 
 import ProfileScreen from '../screens/ProfileScreen';
 import { microAppRegistry } from '../shell/MicroAppRegistry';

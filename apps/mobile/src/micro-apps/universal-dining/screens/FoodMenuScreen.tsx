@@ -25,7 +25,7 @@ import { mockAppData } from '../../../mock';
 import type { RootStackParamList } from '../../../navigation/NavigationTypes';
 import type { MenuItem } from '../types';
 import { MenuCatalog } from '../components/MenuCatalog';
-import { useShellBridge } from '../../../shell/ShellBridge';
+import { useShellBridge } from '../../../hooks/useShellBridge';
 
 
 type FoodMenuRoute = RouteProp<RootStackParamList, 'FoodMenu'>;

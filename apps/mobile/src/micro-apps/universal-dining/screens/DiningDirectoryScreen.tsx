@@ -17,6 +17,7 @@ import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import type { Restaurant } from '../types';
 import type { RootStackParamList } from '../../../navigation/NavigationTypes';
 import { useGetRestaurantsQuery } from '../../../services/diningApi';
+import ActionButton from '../../../components/ActionButton/ActionButton';
 
 type NavigationProp = NativeStackNavigationProp<
   RootStackParamList,
@@ -124,9 +125,12 @@ export default function DiningDirectoryScreen() {
     return (
       <View style={styles.centerState}>
         <Text style={styles.stateText}>Unable to load restaurants.</Text>
-        <TouchableOpacity style={styles.retryButton} onPress={refetch}>
-          <Text style={styles.retryText}>Try Again</Text>
-        </TouchableOpacity>
+        <ActionButton
+          label="Try Again"
+          onPress={refetch}
+          buttonStyle={styles.retryButton}
+          labelStyle={styles.retryText}
+        />
       </View>
     );
   }

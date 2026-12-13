@@ -40,7 +40,7 @@ import {
   useAppSelector,
   addBooking,
 } from '@monorepo/state';
-import { useShellBridge } from '../../../shell/ShellBridge';
+import { useShellBridge } from '../../../hooks/useShellBridge';
 import {
   DynamicBookingFields,
   type BookingValues,

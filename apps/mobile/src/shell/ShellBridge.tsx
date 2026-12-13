@@ -1,6 +1,5 @@
 import React, {
   createContext,
-  useContext,
   useMemo,
   useRef,
   useState,
@@ -51,7 +50,7 @@ interface ShellBridgeValue {
   clearActiveEvent: () => void;
 }
 
-const ShellBridgeContext = createContext<ShellBridgeValue | null>(null);
+export const ShellBridgeContext = createContext<ShellBridgeValue | null>(null);
 
 export function ShellBridgeProvider({ children }: { children: ReactNode }) {
   const auth = useAppSelector((state) => state.auth);
@@ -81,12 +80,4 @@ export function ShellBridgeProvider({ children }: { children: ReactNode }) {
       {children}
     </ShellBridgeContext.Provider>
   );
-}
-
-export function useShellBridge() {
-  const context = useContext(ShellBridgeContext);
-  if (!context) {
-    throw new Error('useShellBridge must be used inside ShellBridgeProvider');
-  }
-  return context;
 }
